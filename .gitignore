@@ -1,7 +1,0 @@
-.env
-.DS_Store
-bin/
-obj/
-node_modules/
-dist/
-.angular/
