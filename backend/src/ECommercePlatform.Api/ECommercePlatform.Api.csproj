@@ -9,6 +9,7 @@
     <ProjectReference Include="..\ECommercePlatform.Infrastructure\ECommercePlatform.Infrastructure.csproj" />
   </ItemGroup>
   <ItemGroup>
+    <PackageReference Include="Humanizer.Core" Version="3.0.10" />
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.*" />
   </ItemGroup>
 </Project>
