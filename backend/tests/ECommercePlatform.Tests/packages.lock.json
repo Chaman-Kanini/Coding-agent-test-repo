@@ -40,6 +40,11 @@
         "resolved": "2.8.2",
         "contentHash": "vm1tbfXhFmjFMUmS4M0J0ASXz3/U5XvXBa6DOQUL3fEz4Vt6YPhv+ESCarx6M6D+9kJkJYZKCNvJMas1+nVfmQ=="
       },
+      "Ardalis.GuardClauses": {
+        "type": "Transitive",
+        "resolved": "6.0.0",
+        "contentHash": "VPCr46YYHjcnunQpixMP/LDH56s85oTvu+wJ4zXu4JNYOm76VD0veDX3gneMV8w1XPnwJWUHrWJXrhaPAJM6QA=="
+      },
       "Microsoft.AspNetCore.TestHost": {
         "type": "Transitive",
         "resolved": "8.0.11",
@@ -485,6 +490,7 @@
       "ecommerceplatform.api": {
         "type": "Project",
         "dependencies": {
+          "Ardalis.GuardClauses": "[6.0.0, )",
           "ECommercePlatform.Application": "[1.0.0, )",
           "ECommercePlatform.Infrastructure": "[1.0.0, )",
           "Microsoft.EntityFrameworkCore": "[8.*, )"
